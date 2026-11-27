@@ -1,7 +1,14 @@
 {
-  "last_updated": "2026-11-26 04:52:17 UTC",
-  "total_dates": 283,
+  "last_updated": "2026-11-27 04:07:10 UTC",
+  "total_dates": 284,
   "dates": [
+    {
+      "date": "2026-11-27",
+      "total": 1109,
+      "highs": 36,
+      "lows": 54,
+      "filled": true
+    },
     {
       "date": "2026-11-26",
       "total": 1109,
