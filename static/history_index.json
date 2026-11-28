@@ -1,7 +1,11 @@
 {
-  "last_updated": "2026-11-27 04:07:06 UTC",
-  "total_history": 284,
+  "last_updated": "2026-11-28 03:49:59 UTC",
+  "total_history": 285,
   "dates": [
+    {
+      "date": "2026-11-28",
+      "filename": "history/result_2026-11-28.json"
+    },
     {
       "date": "2026-11-27",
       "filename": "history/result_2026-11-27.json"

@@ -1,14 +1,8 @@
 {
-  "last_updated": "2026-11-27 04:07:13 UTC",
+  "last_updated": "2026-11-28 03:50:05 UTC",
   "source": "https://finance.yahoo.com/quote/%5EVIX/history/",
   "count": 254,
   "data": [
-    {
-      "date": "2025-11-26",
-      "close": 17.19,
-      "qqq": 614.27,
-      "spy": 679.68
-    },
     {
       "date": "2025-11-28",
       "close": 16.35,
@@ -1526,6 +1520,12 @@
       "close": 26.8,
       "qqq": null,
       "spy": null
+    },
+    {
+      "date": "2026-11-27",
+      "close": 23.81,
+      "qqq": 650.99,
+      "spy": 728.32
     }
   ]
 }
