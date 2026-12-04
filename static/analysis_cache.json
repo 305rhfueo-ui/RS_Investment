@@ -15725,25 +15725,25 @@
     }
   },
   "TCBI": {
-    "timestamp": "2026-12-01",
+    "timestamp": "2026-12-04",
     "data": {
-      "CY_Trend": 4.94,
-      "NY_Trend": 1.86,
+      "CY_Trend": 0.07,
+      "NY_Trend": 0.0,
       "Up_Count": 30,
       "Down_Count": 10,
       "Up_Down_Ratio": 75.0,
       "Order": "NO",
-      "CY_Est": 7.81284,
-      "CY_30": 7.44509,
-      "NY_Est": 8.38562,
-      "NY_30": 8.2327,
+      "CY_Est": 7.8124,
+      "CY_30": 7.80658,
+      "NY_Est": 8.38124,
+      "NY_30": 8.38121,
       "Target_Status": "NO",
       "SALE_CY": 8.51,
-      "SALE_NY": 5.89,
+      "SALE_NY": 5.87,
       "EPS_CY": 14.89,
-      "EPS_NY": 7.33,
+      "EPS_NY": 7.28,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 4051684152.798767
+      "Market_Cap": 3858625772.2299805
     }
   },
   "FRT": {
