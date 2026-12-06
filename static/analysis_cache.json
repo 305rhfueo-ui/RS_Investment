@@ -12889,25 +12889,25 @@
     }
   },
   "ESAB": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -1.52,
-      "NY_Trend": -2.37,
-      "Up_Count": 1,
-      "Down_Count": 20,
-      "Up_Down_Ratio": 4.76,
+      "NY_Trend": -2.41,
+      "Up_Count": 2,
+      "Down_Count": 21,
+      "Up_Down_Ratio": 8.7,
       "Order": "NO",
       "CY_Est": 5.32192,
       "CY_30": 5.40391,
-      "NY_Est": 6.25458,
-      "NY_30": 6.40617,
+      "NY_Est": 6.22367,
+      "NY_30": 6.37708,
       "Target_Status": "NO",
       "SALE_CY": 13.23,
-      "SALE_NY": 8.63,
+      "SALE_NY": 9.17,
       "EPS_CY": 0.99,
-      "EPS_NY": 17.52,
+      "EPS_NY": 16.94,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 5202906694.334679
+      "Market_Cap": 5266326237.1532135
     }
   },
   "GVA": {
@@ -16033,13 +16033,13 @@
     }
   },
   "STN": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 1.64,
       "NY_Trend": 0.97,
-      "Up_Count": 5,
-      "Down_Count": 7,
-      "Up_Down_Ratio": 41.67,
+      "Up_Count": 21,
+      "Down_Count": 8,
+      "Up_Down_Ratio": 72.41,
       "Order": "NO",
       "CY_Est": 6.30467,
       "CY_30": 6.20273,
@@ -16051,7 +16051,7 @@
       "EPS_CY": 18.96,
       "EPS_NY": 10.68,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 10068238974.883118
+      "Market_Cap": 10203264408.266235
     }
   },
   "AX": {
@@ -16473,7 +16473,7 @@
     }
   },
   "WGS": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 217.03,
       "NY_Trend": 8.58,
@@ -16491,7 +16491,7 @@
       "EPS_CY": -70.24,
       "EPS_NY": 212.34,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 1876877479.6459236
+      "Market_Cap": 1803444848.9287262
     }
   },
   "CHD": {
@@ -17177,7 +17177,7 @@
     }
   },
   "BFAM": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -2.09,
       "NY_Trend": -3.96,
@@ -17194,8 +17194,8 @@
       "SALE_NY": 3.23,
       "EPS_CY": 10.01,
       "EPS_NY": 13.15,
-      "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 2350538000.282173
+      "BB_Center_Breakout_5D": "NO",
+      "Market_Cap": 2352455285.5643463
     }
   },
   "MCB": {
@@ -17880,13 +17880,13 @@
     }
   },
   "SHAK": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 8.05,
       "NY_Trend": 2.2,
-      "Up_Count": 36,
-      "Down_Count": 10,
-      "Up_Down_Ratio": 78.26,
+      "Up_Count": 59,
+      "Down_Count": 15,
+      "Up_Down_Ratio": 79.73,
       "Order": "NO",
       "CY_Est": 1.21567,
       "CY_30": 1.12512,
@@ -17898,7 +17898,7 @@
       "EPS_CY": -7.9,
       "EPS_NY": 19.36,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 3132639202.5
+      "Market_Cap": 3004908217.313324
     }
   },
   "ECG": {
@@ -17946,7 +17946,7 @@
     }
   },
   "BAH": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 4.17,
       "NY_Trend": 0.19,
@@ -17964,7 +17964,7 @@
       "EPS_CY": 1.63,
       "EPS_NY": 2.0,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 11630174392.722778
+      "Market_Cap": 12155584115.257431
     }
   },
   "ACLS": {
@@ -17990,13 +17990,13 @@
     }
   },
   "TXT": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -11.96,
       "NY_Trend": -8.91,
-      "Up_Count": 21,
-      "Down_Count": 19,
-      "Up_Down_Ratio": 52.5,
+      "Up_Count": 0,
+      "Down_Count": 4,
+      "Up_Down_Ratio": 0.0,
       "Order": "NO",
       "CY_Est": 5.82,
       "CY_30": 6.61075,
@@ -18008,7 +18008,7 @@
       "EPS_CY": -4.59,
       "EPS_NY": 12.7,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 14173695932.749374
+      "Market_Cap": 14109324406.000313
     }
   },
   "HSBC": {
@@ -18452,16 +18452,16 @@
     }
   },
   "GIB": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
-      "CY_Trend": 0.01,
+      "CY_Trend": 0.04,
       "NY_Trend": 0.8,
-      "Up_Count": 3,
-      "Down_Count": 4,
-      "Up_Down_Ratio": 42.86,
+      "Up_Count": 16,
+      "Down_Count": 13,
+      "Up_Down_Ratio": 55.17,
       "Order": "NO",
       "CY_Est": 9.77037,
-      "CY_30": 9.76951,
+      "CY_30": 9.76684,
       "NY_Est": 10.60603,
       "NY_30": 10.52169,
       "Target_Status": "NO",
@@ -18470,7 +18470,7 @@
       "EPS_CY": 8.8,
       "EPS_NY": 8.55,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 17204386907.427795
+      "Market_Cap": 17498305033.901917
     }
   },
   "PFBC": {
@@ -18540,25 +18540,25 @@
     }
   },
   "OTIS": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
-      "CY_Trend": 0.13,
-      "NY_Trend": -0.75,
-      "Up_Count": 11,
-      "Down_Count": 19,
-      "Up_Down_Ratio": 36.67,
+      "CY_Trend": 0.19,
+      "NY_Trend": -0.53,
+      "Up_Count": 12,
+      "Down_Count": 21,
+      "Up_Down_Ratio": 36.36,
       "Order": "NO",
-      "CY_Est": 4.07379,
-      "CY_30": 4.06842,
-      "NY_Est": 4.48169,
-      "NY_30": 4.51551,
+      "CY_Est": 4.0745,
+      "CY_30": 4.06664,
+      "NY_Est": 4.46526,
+      "NY_30": 4.48883,
       "Target_Status": "NO",
-      "SALE_CY": 6.56,
-      "SALE_NY": 4.41,
-      "EPS_CY": 0.59,
-      "EPS_NY": 10.01,
+      "SALE_CY": 6.55,
+      "SALE_NY": 4.35,
+      "EPS_CY": 0.6,
+      "EPS_NY": 9.59,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 29855317732.35823
+      "Market_Cap": 30167500236.834602
     }
   },
   "NGG": {
@@ -19486,7 +19486,7 @@
     }
   },
   "HHH": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -17.62,
       "NY_Trend": 0.0,
@@ -19504,7 +19504,7 @@
       "EPS_CY": 76.92,
       "EPS_NY": -12.28,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 4709204348.467758
+      "Market_Cap": 4629184662.17733
     }
   },
   "CIB": {
@@ -19706,7 +19706,7 @@
     }
   },
   "BCC": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -19.51,
       "NY_Trend": -28.68,
@@ -19724,7 +19724,7 @@
       "EPS_CY": -10.39,
       "EPS_NY": 19.23,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 2262876703.7893753
+      "Market_Cap": 2235382740.4606247
     }
   },
   "INDB": {
@@ -19904,13 +19904,13 @@
     }
   },
   "RKLB": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 12.02,
       "NY_Trend": -24.99,
-      "Up_Count": 15,
-      "Down_Count": 10,
-      "Up_Down_Ratio": 60.0,
+      "Up_Count": 16,
+      "Down_Count": 19,
+      "Up_Down_Ratio": 45.71,
       "Order": "NO",
       "CY_Est": -0.30786,
       "CY_30": -0.27483,
@@ -19922,17 +19922,17 @@
       "EPS_CY": -16.79,
       "EPS_NY": -77.78,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 40465817000.261826
+      "Market_Cap": 37639333393.82481
     }
   },
   "UBER": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -19.15,
       "NY_Trend": -2.88,
-      "Up_Count": 12,
-      "Down_Count": 63,
-      "Up_Down_Ratio": 16.0,
+      "Up_Count": 15,
+      "Down_Count": 68,
+      "Up_Down_Ratio": 18.07,
       "Order": "NO",
       "CY_Est": 2.56774,
       "CY_30": 3.17606,
@@ -19944,7 +19944,7 @@
       "EPS_CY": -45.71,
       "EPS_NY": 70.88,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 133417612416.14594
+      "Market_Cap": 131824934414.09729
     }
   },
   "HL-B": {
@@ -20278,13 +20278,13 @@
     }
   },
   "GEHC": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -0.01,
       "NY_Trend": 0.4,
-      "Up_Count": 40,
-      "Down_Count": 16,
-      "Up_Down_Ratio": 71.43,
+      "Up_Count": 43,
+      "Down_Count": 15,
+      "Up_Down_Ratio": 74.14,
       "Order": "NO",
       "CY_Est": 5.02161,
       "CY_30": 5.02215,
@@ -20295,8 +20295,8 @@
       "SALE_NY": 4.87,
       "EPS_CY": 9.4,
       "EPS_NY": 9.55,
-      "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 37400841932.24606
+      "BB_Center_Breakout_5D": "YES",
+      "Market_Cap": 38020268553.01181
     }
   },
   "MRVL": {
@@ -20454,25 +20454,25 @@
     }
   },
   "TTAN": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
-      "CY_Trend": 0.18,
-      "NY_Trend": 0.7,
-      "Up_Count": 41,
-      "Down_Count": 18,
-      "Up_Down_Ratio": 69.49,
-      "Order": "NO",
-      "CY_Est": 1.35951,
+      "CY_Trend": 7.39,
+      "NY_Trend": 7.65,
+      "Up_Count": 38,
+      "Down_Count": 22,
+      "Up_Down_Ratio": 63.33,
+      "Order": "YES",
+      "CY_Est": 1.45745,
       "CY_30": 1.35713,
-      "NY_Est": 1.65533,
+      "NY_Est": 1.76965,
       "NY_30": 1.64388,
-      "Target_Status": "NO",
-      "SALE_CY": 18.91,
-      "SALE_NY": 14.54,
-      "EPS_CY": 33.29,
-      "EPS_NY": 21.76,
+      "Target_Status": "YES",
+      "SALE_CY": 20.0,
+      "SALE_NY": 14.44,
+      "EPS_CY": 42.89,
+      "EPS_NY": 21.42,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 6880090812.520332
+      "Market_Cap": 7499379997.869644
     }
   },
   "CSCO": {
@@ -20718,7 +20718,7 @@
     }
   },
   "WK": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -13.74,
       "NY_Trend": -13.82,
@@ -20735,8 +20735,8 @@
       "SALE_NY": 14.59,
       "EPS_CY": 62.76,
       "EPS_NY": 20.47,
-      "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 3690915258.1714783
+      "BB_Center_Breakout_5D": "YES",
+      "Market_Cap": 3771034127.5929565
     }
   },
   "SOLV": {
@@ -21026,7 +21026,7 @@
     }
   },
   "INSP": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 4.14,
       "NY_Trend": -2.67,
@@ -21043,8 +21043,8 @@
       "SALE_NY": 2.47,
       "EPS_CY": -46.23,
       "EPS_NY": 14.91,
-      "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 1639772014.269516
+      "BB_Center_Breakout_5D": "YES",
+      "Market_Cap": 1746946676.668911
     }
   },
   "APTV": {
@@ -21487,13 +21487,13 @@
     }
   },
   "EMBJ": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -10.15,
       "NY_Trend": 3.5,
-      "Up_Count": 2,
-      "Down_Count": 5,
-      "Up_Down_Ratio": 28.57,
+      "Up_Count": 5,
+      "Down_Count": 6,
+      "Up_Down_Ratio": 45.45,
       "Order": "NO",
       "CY_Est": 0.72516,
       "CY_30": 0.80705,
@@ -21505,7 +21505,7 @@
       "EPS_CY": 110.01,
       "EPS_NY": 42.27,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 13966166823.814146
+      "Market_Cap": 13816681158.192883
     }
   },
   "NYT": {
@@ -21619,7 +21619,7 @@
     }
   },
   "STRD": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": null,
       "NY_Trend": null,
@@ -21637,7 +21637,7 @@
       "EPS_CY": null,
       "EPS_NY": null,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 704117277.0484924
+      "Market_Cap": 667411425.6145477
     }
   },
   "CTVA": {
@@ -21971,7 +21971,7 @@
     }
   },
   "EXPO": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -4.09,
       "NY_Trend": -4.2,
@@ -21989,7 +21989,7 @@
       "EPS_CY": 18.9,
       "EPS_NY": 13.63,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 4404783590.783287
+      "Market_Cap": 4471832723.655571
     }
   },
   "GPN": {
@@ -22125,7 +22125,7 @@
     }
   },
   "SBR": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": null,
       "NY_Trend": null,
@@ -22143,7 +22143,7 @@
       "EPS_CY": null,
       "EPS_NY": null,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 884383065.4753685
+      "Market_Cap": 879426085.950737
     }
   },
   "PHIN": {
@@ -22367,36 +22367,36 @@
     }
   },
   "ULS": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
-      "CY_Trend": 1.82,
-      "NY_Trend": 0.5,
+      "CY_Trend": -4.7,
+      "NY_Trend": 0.15,
       "Up_Count": 19,
       "Down_Count": 12,
       "Up_Down_Ratio": 61.29,
       "Order": "NO",
       "CY_Est": 2.30893,
-      "CY_30": 2.2676,
+      "CY_30": 2.42285,
       "NY_Est": 2.65105,
-      "NY_30": 2.6379,
+      "NY_30": 2.64713,
       "Target_Status": "NO",
       "SALE_CY": 7.31,
       "SALE_NY": 10.49,
       "EPS_CY": 16.03,
       "EPS_NY": 14.82,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 16604497929.968773
+      "Market_Cap": 16673145732.955338
     }
   },
   "RDNT": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 11.39,
       "NY_Trend": 17.8,
-      "Up_Count": 8,
-      "Down_Count": 8,
-      "Up_Down_Ratio": 50.0,
-      "Order": "NO",
+      "Up_Count": 10,
+      "Down_Count": 6,
+      "Up_Down_Ratio": 62.5,
+      "Order": "YES",
       "CY_Est": 0.57286,
       "CY_30": 0.51429,
       "NY_Est": 0.966,
@@ -22407,7 +22407,7 @@
       "EPS_CY": 46.89,
       "EPS_NY": 68.63,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 5529997177.998108
+      "Market_Cap": 5719057038.999054
     }
   },
   "PSN": {
@@ -22565,7 +22565,7 @@
     }
   },
   "BXC": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -19.61,
       "NY_Trend": -43.34,
@@ -22583,11 +22583,11 @@
       "EPS_CY": 56.36,
       "EPS_NY": 6.59,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 472344823.7403145
+      "Market_Cap": 470064097.3301048
     }
   },
   "GRVY": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": null,
       "NY_Trend": null,
@@ -22605,7 +22605,7 @@
       "EPS_CY": null,
       "EPS_NY": null,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 488994112.0857239
+      "Market_Cap": 482114662.9142761
     }
   },
   "PSTG": {
@@ -22675,12 +22675,12 @@
     }
   },
   "KFY": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 0.64,
       "NY_Trend": -0.01,
       "Up_Count": 0,
-      "Down_Count": 2,
+      "Down_Count": 4,
       "Up_Down_Ratio": 0.0,
       "Order": "NO",
       "CY_Est": 5.66397,
@@ -22693,7 +22693,7 @@
       "EPS_CY": 7.27,
       "EPS_NY": 12.01,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 3940240285.82016
+      "Market_Cap": 3974612212.0998
     }
   },
   "ATKR": {
@@ -22850,13 +22850,13 @@
     }
   },
   "ES": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 0.52,
       "NY_Trend": -0.3,
-      "Up_Count": 12,
-      "Down_Count": 6,
-      "Up_Down_Ratio": 66.67,
+      "Up_Count": 8,
+      "Down_Count": 5,
+      "Up_Down_Ratio": 61.54,
       "Order": "NO",
       "CY_Est": 4.6577,
       "CY_30": 4.6338,
@@ -22868,7 +22868,7 @@
       "EPS_CY": -2.15,
       "EPS_NY": 5.48,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 27071615604.54811
+      "Market_Cap": 27214750976.5
     }
   },
   "DBD": {
@@ -22894,35 +22894,35 @@
     }
   },
   "PB": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
-      "CY_Trend": 0.5,
-      "NY_Trend": 1.19,
+      "CY_Trend": -0.05,
+      "NY_Trend": -0.29,
       "Up_Count": 39,
       "Down_Count": 11,
       "Up_Down_Ratio": 78.0,
       "Order": "NO",
       "CY_Est": 6.44357,
-      "CY_30": 6.41165,
+      "CY_30": 6.44658,
       "NY_Est": 7.4607,
-      "NY_30": 7.37282,
+      "NY_30": 7.48211,
       "Target_Status": "NO",
       "SALE_CY": 39.77,
       "SALE_NY": 16.86,
       "EPS_CY": 13.24,
       "EPS_NY": 15.79,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 8270715927.691406
+      "Market_Cap": 8207270138.4609375
     }
   },
   "NTR": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -5.08,
       "NY_Trend": 1.14,
-      "Up_Count": 18,
-      "Down_Count": 26,
-      "Up_Down_Ratio": 40.91,
+      "Up_Count": 19,
+      "Down_Count": 39,
+      "Up_Down_Ratio": 32.76,
       "Order": "NO",
       "CY_Est": 4.69347,
       "CY_30": 4.94478,
@@ -22934,7 +22934,7 @@
       "EPS_CY": 2.93,
       "EPS_NY": 9.36,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 32838292879.292435
+      "Market_Cap": 32539588226.981155
     }
   },
   "VVX": {
@@ -22960,13 +22960,13 @@
     }
   },
   "HWC": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -0.56,
       "NY_Trend": -2.61,
-      "Up_Count": 6,
-      "Down_Count": 21,
-      "Up_Down_Ratio": 22.22,
+      "Up_Count": 5,
+      "Down_Count": 24,
+      "Up_Down_Ratio": 17.24,
       "Order": "NO",
       "CY_Est": 6.44611,
       "CY_30": 6.48249,
@@ -22978,7 +22978,7 @@
       "EPS_CY": 12.23,
       "EPS_NY": 10.71,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 4611260362.0
+      "Market_Cap": 4550041869.075733
     }
   },
   "BHP": {
@@ -23026,13 +23026,13 @@
     }
   },
   "WRB": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -0.06,
       "NY_Trend": -0.17,
-      "Up_Count": 28,
-      "Down_Count": 23,
-      "Up_Down_Ratio": 54.9,
+      "Up_Count": 15,
+      "Down_Count": 32,
+      "Up_Down_Ratio": 31.91,
       "Order": "YES",
       "CY_Est": 4.94533,
       "CY_30": 4.94813,
@@ -23044,7 +23044,7 @@
       "EPS_CY": 14.21,
       "EPS_NY": -1.92,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 28469252894.481445
+      "Market_Cap": 28565847789.884766
     }
   },
   "UL": {
@@ -23180,7 +23180,7 @@
     }
   },
   "NWE": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -0.0,
       "NY_Trend": 0.13,
@@ -23290,13 +23290,13 @@
     }
   },
   "CECO": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -4.81,
       "NY_Trend": 46.15,
-      "Up_Count": 8,
-      "Down_Count": 3,
-      "Up_Down_Ratio": 72.73,
+      "Up_Count": 14,
+      "Down_Count": 8,
+      "Up_Down_Ratio": 63.64,
       "Order": "NO",
       "CY_Est": 2.18735,
       "CY_30": 2.29798,
@@ -23308,7 +23308,7 @@
       "EPS_CY": 145.6,
       "EPS_NY": 110.9,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 3239740189.3161545
+      "Market_Cap": 3203977771.7580414
     }
   },
   "STC": {
@@ -23378,25 +23378,25 @@
     }
   },
   "WMB": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
-      "CY_Trend": -0.7,
-      "NY_Trend": -2.73,
-      "Up_Count": 16,
-      "Down_Count": 17,
-      "Up_Down_Ratio": 48.48,
+      "CY_Trend": -0.73,
+      "NY_Trend": -2.87,
+      "Up_Count": 12,
+      "Down_Count": 27,
+      "Up_Down_Ratio": 30.77,
       "Order": "NO",
-      "CY_Est": 2.4015,
-      "CY_30": 2.41849,
-      "NY_Est": 2.54474,
-      "NY_30": 2.61617,
+      "CY_Est": 2.40224,
+      "CY_30": 2.41999,
+      "NY_Est": 2.54465,
+      "NY_30": 2.61993,
       "Target_Status": "NO",
       "SALE_CY": 5.45,
       "SALE_NY": 16.99,
-      "EPS_CY": 14.36,
-      "EPS_NY": 5.96,
+      "EPS_CY": 14.39,
+      "EPS_NY": 5.93,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 92302454045.46918
+      "Market_Cap": 91389802011.94235
     }
   },
   "AFJKU": {
@@ -23620,7 +23620,7 @@
     }
   },
   "MAS": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 3.99,
       "NY_Trend": 1.05,
@@ -23638,7 +23638,7 @@
       "EPS_CY": 19.23,
       "EPS_NY": -0.37,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 16772840063.829231
+      "Market_Cap": 16950187285.618462
     }
   },
   "FNGS": {
@@ -23708,13 +23708,13 @@
     }
   },
   "LNT": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 0.2,
       "NY_Trend": 0.24,
-      "Up_Count": 13,
-      "Down_Count": 9,
-      "Up_Down_Ratio": 59.09,
+      "Up_Count": 15,
+      "Down_Count": 5,
+      "Up_Down_Ratio": 75.0,
       "Order": "NO",
       "CY_Est": 3.43513,
       "CY_30": 3.42833,
@@ -23726,7 +23726,7 @@
       "EPS_CY": 6.68,
       "EPS_NY": 7.3,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 19156451775.02179
+      "Market_Cap": 19086423020.869263
     }
   },
   "DAL": {
@@ -23774,13 +23774,13 @@
     }
   },
   "NGVT": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 2.65,
       "NY_Trend": -2.05,
-      "Up_Count": 3,
-      "Down_Count": 4,
-      "Up_Down_Ratio": 42.86,
+      "Up_Count": 5,
+      "Down_Count": 6,
+      "Up_Down_Ratio": 45.45,
       "Order": "NO",
       "CY_Est": 5.3825,
       "CY_30": 5.24333,
@@ -23792,7 +23792,7 @@
       "EPS_CY": 18.3,
       "EPS_NY": 9.43,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 2022114219.1181183
+      "Market_Cap": 1996778675.3681183
     }
   },
   "WBS": {
@@ -23950,13 +23950,13 @@
     }
   },
   "BHRB": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -0.3,
       "NY_Trend": -0.24,
-      "Up_Count": 3,
-      "Down_Count": 5,
-      "Up_Down_Ratio": 37.5,
+      "Up_Count": 2,
+      "Down_Count": 4,
+      "Up_Down_Ratio": 33.33,
       "Order": "NO",
       "CY_Est": 6.128,
       "CY_30": 6.14667,
@@ -23968,7 +23968,7 @@
       "EPS_CY": -20.62,
       "EPS_NY": 41.36,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 1370747010.8163986
+      "Market_Cap": 1388113588.8016434
     }
   },
   "TSN": {
@@ -23994,13 +23994,13 @@
     }
   },
   "MPTI": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 10.39,
       "NY_Trend": 9.43,
-      "Up_Count": 3,
-      "Down_Count": 1,
-      "Up_Down_Ratio": 75.0,
+      "Up_Count": 8,
+      "Down_Count": 0,
+      "Up_Down_Ratio": 100.0,
       "Order": "NO",
       "CY_Est": 2.815,
       "CY_30": 2.55,
@@ -24012,7 +24012,7 @@
       "EPS_CY": 7.44,
       "EPS_NY": 13.32,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 295922210.0694351
+      "Market_Cap": 288404674.5250168
     }
   },
   "THFF": {
@@ -24213,14 +24213,14 @@
     }
   },
   "TARS": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 164.38,
       "NY_Trend": -143.0,
       "Up_Count": 1,
       "Down_Count": 1,
       "Up_Down_Ratio": 50.0,
-      "Order": "NO",
+      "Order": "YES",
       "CY_Est": -15.31667,
       "CY_30": -5.79333,
       "NY_Est": 0.215,
@@ -24231,7 +24231,7 @@
       "EPS_CY": 863.31,
       "EPS_NY": -101.4,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 4162867770.4068604
+      "Market_Cap": 4125888606.4068604
     }
   },
   "TNK": {
@@ -24345,13 +24345,13 @@
     }
   },
   "SLGL": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 13.48,
       "NY_Trend": 15.28,
-      "Up_Count": 2,
-      "Down_Count": 0,
-      "Up_Down_Ratio": 100.0,
+      "Up_Count": 1,
+      "Down_Count": 1,
+      "Up_Down_Ratio": 50.0,
       "Order": "NO",
       "CY_Est": -8.795,
       "CY_30": -7.75,
@@ -24363,7 +24363,7 @@
       "EPS_CY": 301.6,
       "EPS_NY": 5.29,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 755384505.4008636
+      "Market_Cap": 763150492.4281616
     }
   },
   "SMG": {
@@ -24433,25 +24433,25 @@
     }
   },
   "TECH": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
-      "CY_Trend": -2.09,
-      "NY_Trend": -1.69,
+      "CY_Trend": -3.19,
+      "NY_Trend": -1.21,
       "Up_Count": 4,
       "Down_Count": 2,
       "Up_Down_Ratio": 66.67,
-      "Order": "YES",
-      "CY_Est": 1.99502,
+      "Order": "NO",
+      "CY_Est": 1.97254,
       "CY_30": 2.03751,
-      "NY_Est": 2.27221,
+      "NY_Est": 2.28332,
       "NY_30": 2.31133,
       "Target_Status": "NO",
-      "SALE_CY": 5.42,
-      "SALE_NY": 8.41,
-      "EPS_CY": 3.37,
-      "EPS_NY": 13.89,
-      "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 11466052163.73
+      "SALE_CY": 5.5,
+      "SALE_NY": 10.09,
+      "EPS_CY": 2.2,
+      "EPS_NY": 15.76,
+      "BB_Center_Breakout_5D": "NO",
+      "Market_Cap": 11466051828.148003
     }
   },
   "BHF": {
@@ -24477,13 +24477,13 @@
     }
   },
   "AMBA": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -67.23,
       "NY_Trend": -89.44,
-      "Up_Count": 16,
-      "Down_Count": 24,
-      "Up_Down_Ratio": 40.0,
+      "Up_Count": 0,
+      "Down_Count": 42,
+      "Up_Down_Ratio": 0.0,
       "Order": "NO",
       "CY_Est": 0.26364,
       "CY_30": 0.80441,
@@ -24495,7 +24495,7 @@
       "EPS_CY": -57.48,
       "EPS_NY": -57.72,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 1685302286.2507553
+      "Market_Cap": 1565680295.2530212
     }
   },
   "CRCL": {
@@ -24674,7 +24674,7 @@
     }
   },
   "MLPR": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": null,
       "NY_Trend": null,
@@ -25091,7 +25091,7 @@
     }
   },
   "SMBC": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 0.76,
       "NY_Trend": 0.16,
@@ -25109,7 +25109,7 @@
       "EPS_CY": 4.01,
       "EPS_NY": 3.08,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 708218118.1812744
+      "Market_Cap": 704174957.3187256
     }
   },
   "CBU": {
@@ -25311,7 +25311,7 @@
     }
   },
   "WF": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -2.07,
       "NY_Trend": -1.79,
@@ -25329,7 +25329,7 @@
       "EPS_CY": 6.32,
       "EPS_NY": 18.28,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 17707713610.37323
+      "Market_Cap": 17661287382.12677
     }
   },
   "ANDE": {
@@ -25355,25 +25355,25 @@
     }
   },
   "MO": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
-      "CY_Trend": 0.02,
-      "NY_Trend": 0.61,
-      "Up_Count": 22,
-      "Down_Count": 5,
-      "Up_Down_Ratio": 81.48,
+      "CY_Trend": -0.04,
+      "NY_Trend": 0.42,
+      "Up_Count": 23,
+      "Down_Count": 4,
+      "Up_Down_Ratio": 85.19,
       "Order": "YES",
       "CY_Est": 5.69872,
-      "CY_30": 5.69739,
+      "CY_30": 5.70098,
       "NY_Est": 5.94705,
-      "NY_30": 5.9107,
+      "NY_30": 5.92201,
       "Target_Status": "NO",
       "SALE_CY": 3.0,
       "SALE_NY": 1.14,
       "EPS_CY": 5.14,
       "EPS_NY": 4.36,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 128300884685.18405
+      "Market_Cap": 131877276590.63736
     }
   },
   "MSGE": {
@@ -25399,7 +25399,7 @@
     }
   },
   "BANR": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -1.27,
       "NY_Trend": -1.09,
@@ -25417,7 +25417,7 @@
       "EPS_CY": 7.42,
       "EPS_NY": 8.94,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 2480246650.750122
+      "Market_Cap": 2455101817.0311127
     }
   },
   "GSHD": {
@@ -25509,7 +25509,7 @@
     }
   },
   "CTBI": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -3.4,
       "NY_Trend": -0.26,
@@ -25527,7 +25527,7 @@
       "EPS_CY": 13.51,
       "EPS_NY": 5.19,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 1198356546.088745
+      "Market_Cap": 1194176594.3417206
     }
   },
   "MKC.V": {
@@ -25729,13 +25729,13 @@
     }
   },
   "ASH": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -1.26,
       "NY_Trend": -0.58,
-      "Up_Count": 9,
-      "Down_Count": 6,
-      "Up_Down_Ratio": 60.0,
+      "Up_Count": 11,
+      "Down_Count": 9,
+      "Up_Down_Ratio": 55.0,
       "Order": "YES",
       "CY_Est": 4.26537,
       "CY_30": 4.31974,
@@ -25747,7 +25747,7 @@
       "EPS_CY": 28.86,
       "EPS_NY": 15.28,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 3313344766.2317505
+      "Market_Cap": 3320231981.678833
     }
   },
   "O": {
@@ -25993,7 +25993,7 @@
     }
   },
   "VIST": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 16.14,
       "NY_Trend": 17.7,
@@ -26011,7 +26011,7 @@
       "EPS_CY": 233.64,
       "EPS_NY": 13.65,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 5611500817.828171
+      "Market_Cap": 5526986354.061127
     }
   },
   "XYZ": {
@@ -26125,25 +26125,25 @@
     }
   },
   "FCX": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -1.71,
-      "NY_Trend": -3.81,
-      "Up_Count": 28,
-      "Down_Count": 15,
-      "Up_Down_Ratio": 65.12,
+      "NY_Trend": -2.14,
+      "Up_Count": 22,
+      "Down_Count": 20,
+      "Up_Down_Ratio": 52.38,
       "Order": "NO",
       "CY_Est": 3.14229,
       "CY_30": 3.19706,
       "NY_Est": 4.18898,
-      "NY_30": 4.35504,
+      "NY_30": 4.28045,
       "Target_Status": "NO",
       "SALE_CY": 15.39,
       "SALE_NY": 21.1,
       "EPS_CY": 77.53,
       "EPS_NY": 33.31,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 77228256911.97227
+      "Market_Cap": 77572643968.62476
     }
   },
   "D": {
@@ -26257,25 +26257,25 @@
     }
   },
   "TEM": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
-      "CY_Trend": -59.89,
-      "NY_Trend": -10.13,
+      "CY_Trend": 10.16,
+      "NY_Trend": 5.46,
       "Up_Count": 16,
       "Down_Count": 10,
       "Up_Down_Ratio": 61.54,
       "Order": "NO",
       "CY_Est": -0.10279,
-      "CY_30": -0.25628,
+      "CY_30": -0.09331,
       "NY_Est": -0.04169,
-      "NY_30": -0.04639,
-      "Target_Status": "NO",
+      "NY_30": -0.03953,
+      "Target_Status": "YES",
       "SALE_CY": 25.89,
       "SALE_NY": 24.14,
       "EPS_CY": -83.15,
       "EPS_NY": -59.44,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 12819501691.236526
+      "Market_Cap": 12615541350.121632
     }
   },
   "NMM": {
@@ -26345,7 +26345,7 @@
     }
   },
   "HBCP": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -5.11,
       "NY_Trend": -2.77,
@@ -26363,7 +26363,7 @@
       "EPS_CY": -3.69,
       "EPS_NY": 8.79,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 455545395.00299835
+      "Market_Cap": 456245517.16999817
     }
   },
   "BBW": {
@@ -26873,7 +26873,7 @@
     }
   },
   "ACMR": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 1.26,
       "NY_Trend": -0.06,
@@ -26891,7 +26891,7 @@
       "EPS_CY": 34.53,
       "EPS_NY": 35.66,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 3217012763.5142746
+      "Market_Cap": 2913864321.1800156
     }
   },
   "FR": {
@@ -27224,7 +27224,7 @@
     }
   },
   "FBIZ": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 6.08,
       "NY_Trend": 2.47,
@@ -27242,7 +27242,7 @@
       "EPS_CY": 16.97,
       "EPS_NY": 2.5,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 593504818.7720718
+      "Market_Cap": 593421513.75
     }
   },
   "LIF": {
@@ -27268,13 +27268,13 @@
     }
   },
   "ESEA": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -5.02,
       "NY_Trend": 10.76,
-      "Up_Count": 0,
-      "Down_Count": 4,
-      "Up_Down_Ratio": 0.0,
+      "Up_Count": 2,
+      "Down_Count": 2,
+      "Up_Down_Ratio": 50.0,
       "Order": "NO",
       "CY_Est": 17.23,
       "CY_30": 18.14,
@@ -27286,7 +27286,7 @@
       "EPS_CY": 2.93,
       "EPS_NY": -1.13,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 430166588.18252563
+      "Market_Cap": 436093109.29909134
     }
   },
   "XMTR": {
@@ -27751,13 +27751,13 @@
     }
   },
   "FTI": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 4.93,
       "NY_Trend": 4.92,
-      "Up_Count": 36,
+      "Up_Count": 41,
       "Down_Count": 7,
-      "Up_Down_Ratio": 83.72,
+      "Up_Down_Ratio": 85.42,
       "Order": "NO",
       "CY_Est": 3.30099,
       "CY_30": 3.14599,
@@ -27769,7 +27769,7 @@
       "EPS_CY": 34.73,
       "EPS_NY": 15.33,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 24259312219.61496
+      "Market_Cap": 24267089064.52874
     }
   },
   "ENLT": {
@@ -28521,13 +28521,13 @@
     }
   },
   "TECK": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 6.91,
       "NY_Trend": 0.4,
-      "Up_Count": 34,
-      "Down_Count": 8,
-      "Up_Down_Ratio": 80.95,
+      "Up_Count": 26,
+      "Down_Count": 12,
+      "Up_Down_Ratio": 68.42,
       "Order": "NO",
       "CY_Est": 6.76578,
       "CY_30": 6.32851,
@@ -28539,7 +28539,7 @@
       "EPS_CY": 118.96,
       "EPS_NY": -16.22,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 28153913239.800583
+      "Market_Cap": 27859314269.80641
     }
   },
   "IREN": {
@@ -28653,7 +28653,7 @@
     }
   },
   "PCVX": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -3.69,
       "NY_Trend": -5.96,
@@ -28671,7 +28671,7 @@
       "EPS_CY": 39.25,
       "EPS_NY": -14.61,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 8369319826.387379
+      "Market_Cap": 8302834124.223301
     }
   },
   "VXZ": {
@@ -28873,13 +28873,13 @@
     }
   },
   "RAL": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 9.49,
       "NY_Trend": 8.56,
-      "Up_Count": 24,
-      "Down_Count": 2,
-      "Up_Down_Ratio": 92.31,
+      "Up_Count": 32,
+      "Down_Count": 0,
+      "Up_Down_Ratio": 100.0,
       "Order": "YES",
       "CY_Est": 3.14547,
       "CY_30": 2.87283,
@@ -28891,29 +28891,29 @@
       "EPS_CY": 16.93,
       "EPS_NY": 16.64,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 8450185427.606079
+      "Market_Cap": 8420248126.383789
     }
   },
   "SU": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
-      "CY_Trend": 2.72,
+      "CY_Trend": 1.69,
       "NY_Trend": 9.08,
-      "Up_Count": 22,
-      "Down_Count": 1,
-      "Up_Down_Ratio": 95.65,
+      "Up_Count": 19,
+      "Down_Count": 7,
+      "Up_Down_Ratio": 73.08,
       "Order": "NO",
-      "CY_Est": 12.70618,
-      "CY_30": 12.37003,
+      "CY_Est": 12.95051,
+      "CY_30": 12.73562,
       "NY_Est": 9.94593,
       "NY_30": 9.11814,
       "Target_Status": "NO",
-      "SALE_CY": 39.62,
-      "SALE_NY": -11.36,
-      "EPS_CY": 175.62,
-      "EPS_NY": -21.72,
+      "SALE_CY": 39.72,
+      "SALE_NY": -10.98,
+      "EPS_CY": 180.92,
+      "EPS_NY": -23.2,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 78087541764.51453
+      "Market_Cap": 78133591787.77179
     }
   },
   "ETSY": {
@@ -29159,25 +29159,25 @@
     }
   },
   "DOCU": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
-      "CY_Trend": 0.0,
-      "NY_Trend": 0.12,
-      "Up_Count": 50,
-      "Down_Count": 16,
-      "Up_Down_Ratio": 75.76,
+      "CY_Trend": 1.43,
+      "NY_Trend": -0.27,
+      "Up_Count": 9,
+      "Down_Count": 4,
+      "Up_Down_Ratio": 69.23,
       "Order": "YES",
-      "CY_Est": 4.62108,
+      "CY_Est": 4.6872,
       "CY_30": 4.62106,
-      "NY_Est": 5.21605,
+      "NY_Est": 5.19614,
       "NY_30": 5.21004,
       "Target_Status": "NO",
-      "SALE_CY": 8.86,
-      "SALE_NY": 8.0,
-      "EPS_CY": 20.34,
-      "EPS_NY": 12.88,
+      "SALE_CY": 9.15,
+      "SALE_NY": 8.16,
+      "EPS_CY": 22.06,
+      "EPS_NY": 10.86,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 14339156345.592407
+      "Market_Cap": 16499748234.407593
     }
   },
   "CELH": {
@@ -29269,7 +29269,7 @@
     }
   },
   "PFIS": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 4.12,
       "NY_Trend": 2.15,
@@ -29287,7 +29287,7 @@
       "EPS_CY": 8.15,
       "EPS_NY": 12.03,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 665912507.5484009
+      "Market_Cap": 666713426.7741699
     }
   },
   "ASGN": {
@@ -30125,7 +30125,7 @@
     }
   },
   "VPG": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -28.24,
       "NY_Trend": -7.64,
@@ -30143,7 +30143,7 @@
       "EPS_CY": -17.01,
       "EPS_NY": 306.55,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 706915216.0349274
+      "Market_Cap": 684137292.9301453
     }
   },
   "KARO": {
@@ -31857,13 +31857,13 @@
     }
   },
   "UCTT": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 10.27,
       "NY_Trend": 4.93,
-      "Up_Count": 19,
+      "Up_Count": 20,
       "Down_Count": 1,
-      "Up_Down_Ratio": 95.0,
+      "Up_Down_Ratio": 95.24,
       "Order": "NO",
       "CY_Est": 3.43083,
       "CY_30": 3.11122,
@@ -31875,7 +31875,7 @@
       "EPS_CY": 226.75,
       "EPS_NY": 90.97,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 1938070017.8718605
+      "Market_Cap": 1772127911.6406975
     }
   },
   "AGL": {
@@ -31901,7 +31901,7 @@
     }
   },
   "AXTI": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 35.71,
       "NY_Trend": 13.26,
@@ -31919,7 +31919,7 @@
       "EPS_CY": -387.32,
       "EPS_NY": 116.33,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 2718933590.6709557
+      "Market_Cap": 2412010331.8421745
     }
   },
   "MANE": {
@@ -32517,13 +32517,13 @@
     }
   },
   "COHU": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 12.85,
       "NY_Trend": 32.48,
-      "Up_Count": 21,
-      "Down_Count": 3,
-      "Up_Down_Ratio": 87.5,
+      "Up_Count": 23,
+      "Down_Count": 2,
+      "Up_Down_Ratio": 92.0,
       "Order": "NO",
       "CY_Est": 1.05375,
       "CY_30": 0.93375,
@@ -32535,7 +32535,7 @@
       "EPS_CY": -578.98,
       "EPS_NY": 127.4,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 2219696371.053623
+      "Market_Cap": 2098957806.1276398
     }
   },
   "CGNX": {
@@ -32583,7 +32583,7 @@
     }
   },
   "VSAT": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -551.41,
       "NY_Trend": -172.0,
@@ -32601,7 +32601,7 @@
       "EPS_CY": -141.2,
       "EPS_NY": -71.72,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 10435042907.539154
+      "Market_Cap": 9936743959.855423
     }
   },
   "BTSG": {
@@ -32759,13 +32759,13 @@
     }
   },
   "MRX": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 1.4,
       "NY_Trend": 9.81,
-      "Up_Count": 14,
-      "Down_Count": 4,
-      "Up_Down_Ratio": 77.78,
+      "Up_Count": 15,
+      "Down_Count": 7,
+      "Up_Down_Ratio": 68.18,
       "Order": "NO",
       "CY_Est": 6.26676,
       "CY_30": 6.18012,
@@ -32777,7 +32777,7 @@
       "EPS_CY": 57.06,
       "EPS_NY": 15.11,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 4575506479.050232
+      "Market_Cap": 4533476312.636978
     }
   },
   "PDFS": {
@@ -33991,7 +33991,7 @@
     }
   },
   "SMCIP": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": null,
       "NY_Trend": null,
@@ -34321,13 +34321,13 @@
     }
   },
   "HPE": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": 10.32,
       "NY_Trend": 9.25,
-      "Up_Count": 21,
-      "Down_Count": 2,
-      "Up_Down_Ratio": 91.3,
+      "Up_Count": 47,
+      "Down_Count": 4,
+      "Up_Down_Ratio": 92.16,
       "Order": "NO",
       "CY_Est": 5.22173,
       "CY_30": 4.73345,
@@ -34339,17 +34339,17 @@
       "EPS_CY": 31.53,
       "EPS_NY": 14.39,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 63181157791.137695
+      "Market_Cap": 60825521606.44531
     }
   },
   "VYLR": {
-    "timestamp": "2026-12-03",
+    "timestamp": "2026-12-06",
     "data": {
       "CY_Trend": -0.08,
       "NY_Trend": 1.04,
-      "Up_Count": 2,
-      "Down_Count": 3,
-      "Up_Down_Ratio": 40.0,
+      "Up_Count": 10,
+      "Down_Count": 17,
+      "Up_Down_Ratio": 37.04,
       "Order": "NO",
       "CY_Est": 2.35073,
       "CY_30": 2.35268,
@@ -34361,7 +34361,7 @@
       "EPS_CY": -29.62,
       "EPS_NY": 12.17,
       "BB_Center_Breakout_5D": "YES",
-      "Market_Cap": 47725510465.50804
+      "Market_Cap": 47445244414.77638
     }
   }
 }
