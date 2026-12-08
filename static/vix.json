@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-08 08:16:34 UTC",
+  "last_updated": "2026-12-08 22:25:53 UTC",
   "source": "https://finance.yahoo.com/quote/%5EVIX/history/",
-  "count": 254,
+  "count": 255,
   "data": [
     {
       "date": "2025-12-08",
       "close": 16.66,
-      "qqq": 624.28,
-      "spy": 683.63
+      "qqq": null,
+      "spy": null
     },
     {
       "date": "2025-12-09",
@@ -1526,6 +1526,12 @@
       "close": 23.26,
       "qqq": 644.16,
       "spy": 721.14
+    },
+    {
+      "date": "2026-12-08",
+      "close": 21.83,
+      "qqq": 649.73,
+      "spy": 724.36
     }
   ]
 }
