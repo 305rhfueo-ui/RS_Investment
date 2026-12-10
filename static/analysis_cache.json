@@ -15725,7 +15725,7 @@
     }
   },
   "TCBI": {
-    "timestamp": "2026-12-07",
+    "timestamp": "2026-12-10",
     "data": {
       "CY_Trend": 0.07,
       "NY_Trend": 0.0,
@@ -15743,7 +15743,7 @@
       "EPS_CY": 14.89,
       "EPS_NY": 7.28,
       "BB_Center_Breakout_5D": "NO",
-      "Market_Cap": 3837410544.2299805
+      "Market_Cap": 4286748969.68
     }
   },
   "FRT": {

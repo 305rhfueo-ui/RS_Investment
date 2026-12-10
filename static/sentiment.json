@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-09 22:24:46 UTC",
+  "last_updated": "2026-12-10 10:14:03 UTC",
   "source": "https://www.aaii.com/sentimentsurvey/sent_results",
-  "count": 21,
+  "count": 22,
   "data": [
     {
       "date": "2026-07-15",
@@ -149,6 +149,13 @@
       "neutral": 22.6,
       "bearish": 34.7,
       "spread": 8.0
+    },
+    {
+      "date": "2026-12-09",
+      "bullish": 41.5,
+      "neutral": 22.6,
+      "bearish": 35.8,
+      "spread": 5.7
     }
   ]
 }
